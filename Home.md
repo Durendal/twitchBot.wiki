@@ -2,10 +2,10 @@
 
 ## Modules
 
-- [Admins](Admins)
-- [Polls](Polls)
-- [Bot](Bot)
-- [Scraper](Scraper)
-- [Social Media](Social Media)
-- [Trivia](Trivia)
-- [Money Games](Money Games)
+- [Admins](admins)
+- [Polls](polls)
+- [Bot](bot)
+- [Scraper](scraper)
+- [Social Media](social-media)
+- [Trivia](trivia)
+- [Money Games](money-games)
