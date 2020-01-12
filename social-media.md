@@ -27,5 +27,5 @@ The Social Media module stores data about the twitch channels various social med
 ### !delyoutube
     Removes the channel YouTube URL (!youtube will no longer return a response)
 
-### !set <platform> <url>
+### !set \<platform\> \<url\>
     Adds <url> for the respective <platform>
