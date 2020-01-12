@@ -2,7 +2,7 @@
 
 ## Modules
 
-- [Admins](admins.md)
+- [Admins](Admins)
 - [Polls](polls.md)
 - [Bot](bot.md)
 - [Scraper](scraper.md)
